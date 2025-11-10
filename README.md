@@ -1,5 +1,7 @@
 # Lineage 2 Trade Market - Marketplace de Comércio
 
+View: https://3000-iputpmelajcsu285vbi07-a97154d0.manusvm.computer/
+
 Marketplace interativo e imersivo para compra e venda de itens, Adena e contas de Lineage 2 com integração MetaMask e pagamento em MATIC.
 
 ## 🎮 Características Principais
